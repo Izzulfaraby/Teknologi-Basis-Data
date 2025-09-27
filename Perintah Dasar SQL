@@ -1,0 +1,39 @@
+1. Pembuatan Basis Data
+  - create database (nama_database)
+
+2. Menghapus Basis Data
+  - Drop database (nama_database)
+
+3. Pembuatan Tabel Dalam Basis Data
+  - CREATE TABLE nama_tabel (
+    nama_kolom1 tipe_data [keterangan],
+    nama_kolom2 tipe_data [keterangan],
+    ...
+    PRIMARY KEY (nama_kolom)
+    );
+
+
+4 Menghapus tabel 
+  - drop (nma_tabel)
+
+5 Mengupdate atribut tabel
+  - ALTER TABLE nama_tabel 
+    RENAME COLUMN nama_kolom_lama TO nama_kolom_baru;
+  - ALTER TABLE nama_tabel 
+    CHANGE nama_kolom_lama nama_kolom_baru tipe_data;
+
+6. Mengisi tabel
+  - INSERT INTO nama_tabel (kolom1, kolom2, kolom3, ...) 
+    VALUES (nilai1, nilai2, nilai3, ...);
+
+
+7. Mengupdate isian tabel
+  - UPDATE nama_tabel
+    SET nama_kolom = 'nilai_baru'
+    WHERE kondisi;
+
+8. Menampilkan isi tabel
+  - SELECT * FROM nama_tabel;
+
+
+
